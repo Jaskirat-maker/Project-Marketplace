@@ -1,0 +1,191 @@
+/* ===== Project Marketplace Styling ===== */
+
+.app {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+  color: #2563eb;
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  font-weight: 500;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: #1e293b;
+  transition: color 0.3s;
+}
+
+.nav-links li:hover {
+  color: #2563eb;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #dbeafe;
+}
+
+.search-box {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-box input {
+  width: 45%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-box button {
+  background-color: #1e40af;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Projects */
+.main {
+  padding: 50px 80px;
+}
+
+.section-title {
+  color: #1e40af;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.domain {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.desc {
+  margin: 10px 0;
+  color: #475569;
+}
+
+.owner, .members {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.join-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.join-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Post Project */
+.post-project {
+  margin-top: 60px;
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+}
+
+.project-form input,
+.project-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 1rem;
+}
+
+.project-form textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.project-form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.project-form button:hover {
+  background-color: #1e40af;
+}
+
+/* Footer */
+.footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}

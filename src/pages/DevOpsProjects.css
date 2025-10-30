@@ -1,0 +1,71 @@
+.devops-container {
+  background-color: #0b071a;
+  color: white;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.devops-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.devops-container p {
+  color: #cfcfcf;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.project-card {
+  background: linear-gradient(135deg, #1a103d, #2b1f72);
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 380px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(123, 47, 247, 0.2);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.4);
+}
+
+.project-card h3 {
+  color: #00bfff;
+  font-size: 1.3rem;
+}
+
+.project-card p {
+  color: #ccc;
+  margin: 0.7rem 0;
+}
+
+.tech-stack {
+  margin-top: 0.5rem;
+}
+
+.tech-item {
+  display: inline-block;
+  background: #2e2564;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.3rem 0.8rem;
+  margin: 0.2rem;
+  font-size: 0.85rem;
+}
+
+.contributors {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #aaa;
+}
